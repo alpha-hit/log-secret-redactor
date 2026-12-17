@@ -1,0 +1,1 @@
+{"description":"Fastest correct log secret redactor in Node: masks API tokens, emails and card numbers in exact order, byte-preserving.","license":"MIT","name":"log-secret-redactor","private":true,"type":"module","version":"1.0.0"}
